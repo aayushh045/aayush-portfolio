@@ -314,7 +314,7 @@ function App() {
           viewport={{ once: true }}
         >
           <p className="section-label">03 / SELECTED WORK</p>
-          <h2>THINGS I'VE <span>BUILT.</span></h2>
+          <h2>PROJECTS &<span>CREATIONS.</span></h2>
           <p className="section-subtitle">
             A selection of personal projects and practical development work.
           </p>
