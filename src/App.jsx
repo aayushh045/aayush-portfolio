@@ -425,12 +425,6 @@ function App() {
             <span>EMAIL ME AT</span>
             <a href={`mailto:${profile.email}?subject=Portfolio%20Enquiry`}>
               {profile.email}
-              <div className="contact-email">
-                <span>CALL ME AT</span>
-                <a href="tel:+918817073713">
-                  +91 88170 73713
-                </a>
-              </div>
             </a>
           </div>
           <div className="contact-socials">
